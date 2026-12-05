@@ -2,10 +2,6 @@
 
 # Hello, world! 👋
 
-### Frontend Developer | UI/UX Design
-
-**Designs for people. Driven by purpose.**
-
 I'm a Bristol-based frontend developer combining creativity, technology and a people-first approach to build meaningful digital experiences.
 
 With a background in the charity sector and social work, I'm passionate about digital projects with a cause, using technology and human-centred design to make a positive difference to people's lives.
