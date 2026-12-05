@@ -1,3 +1,5 @@
+[![Kat Mann — Frontend Developer and UI/UX Design](./kat-mann-banner.png)](https://katmann.co.uk)
+
 # Hello, world! 👋
 
 ### Frontend Developer | UI/UX Design
