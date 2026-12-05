@@ -32,8 +32,8 @@ With a background in the charity sector and social work, I'm passionate about di
 
 ## Education & professional development
 
-- Imperial College London — Full Stack Web Development
-- Microsoft — UI/UX Design
+- Imperial College London: Full Stack Web Development
+- Microsoft: UI/UX Design
 - MSc Social Work
 - BA Music
 
