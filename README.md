@@ -10,8 +10,8 @@ With a background in the charity sector and social work, I'm passionate about di
 
 ![React](https://img.shields.io/badge/React-3025BC?style=for-the-badge&logo=react&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-3025BC?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-3025BC?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-3025BC?style=for-the-badge&logo=css&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-3025BC?style=for-the-badge&logo=html&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-3025BC?style=for-the-badge&logo=css&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3025BC?style=for-the-badge&logo=supabase&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-3025BC?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-3025BC?style=for-the-badge&logo=bootstrap&logoColor=white)
